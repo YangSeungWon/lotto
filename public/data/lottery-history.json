@@ -1,5 +1,20 @@
 [
   {
+    "round": 1250,
+    "date": "2026-11-14",
+    "numbers": [
+      1,
+      5,
+      18,
+      23,
+      27,
+      28
+    ],
+    "bonusNumber": 8,
+    "firstPrizeAmount": 3103164459,
+    "firstPrizeWinners": 9
+  },
+  {
     "round": 1249,
     "date": "2026-11-07",
     "numbers": [
